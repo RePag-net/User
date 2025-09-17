@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package >
+  <metadata>
+    <id>RePag.Dialogs.User</id>
+    <version>2.15.7</version>
+    <authors>René Pagel</authors>
+    <owners>RePag</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <projectUrl>https://repag.net/</projectUrl>
+    <icon>content\NuGetLogo.png</icon>
+    <description>Some Dialogs for user assistance</description>
+    <summary>
+      Contains Dialogs for printing including print preview and show CPU instructions.
+    </summary>
+    <releaseNotes>https://github.com/RePag-net/RePag-net.github.io/releases/tag/2.4.7</releaseNotes>
+    <copyright>Copyright 2025</copyright>
+    <tags>native RePag Print Print-preview CPU instruction</tags>
+    <dependencies>
+      <group targetFramework="native0.0">
+        <dependency version="2.4.7" id="RePag.Core"/>
+        <dependency version="3.15.8" id="RePag.FileVersion"/>
+        <dependency version="2.27.7" id="RePag.System"/>
+        <dependency version="3.25.7" id="RePag.GUI"/>
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="Release.txt" target="content"/>
+    <file src="..\..\content\NuGetLogo.png" target="content"/>
+    <file src="..\..\Include\User.h" target="include"/>
+    <file src="..\..\Include\Print.h" target="include"/>
+		<file src="..\..\Release\x86\User.dll" target="runtimes\x86\native"/>
+		<file src="..\..\Release\x86\User.lib" target="lib\x86\native"/>
+		<file src="..\..\Release\x86\User.pdb" target="pdb\x86\native"/>
+		<file src="..\..\Release\x86\Print.dll" target="runtimes\x86\native"/>
+		<file src="..\..\Release\x86\Print.lib" target="lib\x86\native"/>
+		<file src="..\..\Release\x86\Print.pdb" target="pdb\x86\native"/>
+    <file src="..\..\Release\x64\User.dll" target="runtimes\x64\native"/>
+    <file src="..\..\Release\x64\User.lib" target="lib\x64\native"/>
+		<file src="..\..\Release\x64\User.pdb" target="pdb\x64\native"/>
+    <file src="..\..\Release\x64\Print.dll" target="runtimes\x64\native"/>
+    <file src="..\..\Release\x64\Print.lib" target="lib\x64\native"/>
+		<file src="..\..\Release\x64\Print.pdb" target="pdb\x64\native"/>
+  </files>
+</package>
