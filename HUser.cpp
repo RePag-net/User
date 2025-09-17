@@ -3,6 +3,11 @@
 #pragma comment(lib, "Ws2_32")
 #pragma comment(lib, "gdiplus")
 
+#pragma comment(lib, "CompSys")
+#pragma comment(lib, "ADT")
+#pragma comment(lib, "ProgDlg")
+#pragma comment(lib, "StdElem")
+
 //---------------------------------------------------------------------------
 BOOL APIENTRY DllMain(HMODULE hModule, DWORD  ulreason, LPVOID lpReserved)
 {
